@@ -54,6 +54,14 @@
       "version": "a96be2b5097ab8629f8703d87690eccbed627499",
       "capeUrl": "https://raw.githubusercontent.com/vasutherudra-cloud/yorii-profiles/ee70ae0a642b1e66bc38d2c311db0ed289c51cea/capes/Bobby_bhaiya13.png",
       "capeVersion": "ee70ae0a642b1e66bc38d2c311db0ed289c51cea"
+    },
+    "Dhamodar": {
+      "kind": "public",
+      "uuid": "a5d8fd19-6742-4728-a758-c4cacfe03a34",
+      "skinUrl": "https://raw.githubusercontent.com/yorii-accounts/yorii-skins/56d4ad4243253a1c95a160e7a26ce8040e10ecd8/skins/Dhamodar.png",
+      "version": "56d4ad4243253a1c95a160e7a26ce8040e10ecd8",
+      "lastSeenAt": 1795938092784,
+      "claimTokenHash": "d35d92614a5b782399ede45ee75656d8e7027fb6896a2af1fc56d30fa4ede8a1"
     }
   }
 }
